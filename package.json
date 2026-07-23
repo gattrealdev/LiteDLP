@@ -1,18 +1,29 @@
 {
   "name": "litedlp",
   "version": "1.0.0",
-  "description": "High-performance, modular media extractor and downloader framework > By Milo",
-  "main": "src/index.js",
+  "description": "High performance, modular media extractor and downloader framework for Node.js 20",
   "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
   "engines": {
     "node": ">=20.0.0"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test test/*.test.js"
   },
+  "keywords": [
+    "downloader",
+    "youtube",
+    "extractor",
+    "yt-dlp",
+    "media",
+    "stream"
+  ],
   "author": "0xmilo",
   "license": "MIT",
   "dependencies": {
-    "lru-cache": "^10.0.1"
+    "lru-cache": "^10.2.0"
   }
 }
